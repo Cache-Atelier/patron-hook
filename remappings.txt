@@ -1,0 +1,12 @@
+forge-std/=node_modules/forge-std/src/
+
+@uniswap/v4-core/=node_modules/@uniswap/v4-core/
+@uniswap/v4-periphery/=node_modules/@uniswap/v4-periphery/
+v4-core/=node_modules/@uniswap/v4-core/
+v4-periphery/=node_modules/@uniswap/v4-periphery/
+
+@openzeppelin/=node_modules/@openzeppelin/
+
+hookmate/=node_modules/hookmate/src/
+permit2/src/=node_modules/@uniswap/permit2/src/
+solmate/=node_modules/solmate/
